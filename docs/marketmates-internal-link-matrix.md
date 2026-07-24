@@ -15,6 +15,20 @@ Use this as an editorial implementation sheet for WordPress/internal linking. Pr
 
 ---
 
+## Implementation status
+
+Applied and verified on MarketMates staging on 24 July 2026:
+
+- [x] `/learn/forex/position-sizing/` — Position Sizing Game, Position Sizing Calculator, ATR Scale-In Calculator
+- [x] `/learn/forex-course/lesson-5-achieving-your-goals-through-position-sizing/` — Position Sizing Game, Position Sizing Calculator, ATR Scale-In Calculator
+- [x] `/learn/forex-course/lesson-12-how-to-monitor-and-improve-your-trading-performance/` — R-Multiple Analyst, Trading Edge Simulator, Drawdown Recovery Calculator
+- [x] `/learn/forex-course/lesson-4-setting-winning-forex-trading-objectives/` — Position Sizing Calculator, Compounding Returns Calculator, Drawdown Recovery Calculator
+- [x] `/learn/forex/what-is-spread-in-trading/` — Trading Fees Calculator
+
+These entries record staging implementation only. Production remains unchanged pending review and approval.
+
+---
+
 ## Tool 1 — Position Sizing Game
 
 **Tool URL:** https://marblelab.marketmates.com/position-sizing/
